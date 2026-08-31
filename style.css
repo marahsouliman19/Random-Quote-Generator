@@ -1,0 +1,79 @@
+body{
+background-image: linear-gradient(to right,pink,rgb(82, 15, 82));
+justify-content: center;
+align-items: center;
+text-align: center;
+min-height: 100vh;
+}
+h1{
+  color:rgb(51, 14, 51);
+  font-size: xxx-large;
+  font-style: normal;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  padding-bottom: 40px;
+}
+.container{
+    background-color: pink;
+    width: 500px;
+    height: 400px;
+    margin:auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 30px;
+    border-radius: 4%;
+    border: 4px purple solid;
+    box-shadow: 10px 20px 23px rgba(255, 192, 203, 0.3);
+    ;
+    flex-direction: column;
+    margin-top: auto;
+}
+#quote::before{
+    content:"~" ;
+    color: rgb(40, 6, 40);
+    font-style: italic;
+    font-size: xx-large;
+}
+#quote{
+    color:rgb(134, 50, 134) ;
+   font-size: x-large; 
+ font-style: italic;
+   padding: 10px 10px;
+   line-height: 20px;
+   margin: 10px 10px ;
+   transition: opacity 0.5s ease;
+   line-height: 35px;
+}
+#quote::after{
+    content:"~" ;
+    color: rgb(40, 6, 40);
+    font-style: italic;
+    font-size: xx-large;}
+#author{
+font-weight: 400;
+font-size: large;
+    color:rgb(49, 6, 49) ;
+    font-family:cursive;
+    margin-top: 80px;
+    margin-bottom: 60px;
+    text-align: right;
+   transition: opacity 0.5s ease;
+
+}
+#button{
+    background-color: purple;
+    font-size: xx-large;
+   box-shadow: 10px 20px 23px rgba(133, 3, 122, 0.3);
+     border-radius: 10%;
+    border: 3px pink solid ;
+cursor: pointer;
+padding: 10px 10px;
+    font-family:cursive;
+      margin-top: auto;
+
+}
+#button::hover{
+    color: purple;
+background-color: rgb(212, 150, 161);
+transform: scale(1.05);
+}
